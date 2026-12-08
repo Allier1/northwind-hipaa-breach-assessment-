@@ -191,17 +191,10 @@ The key decision required is whether to issue precautionary notifications for In
 5. Organisations should implement monitoring capable of detecting inappropriate access to sensitive records.
 6. Technical controls should support employees handling PHI rather than relying solely on user judgement.
 
----
 
-# Disclaimer
+Northwind Health, its employees, clinics, systems, and all incidents referenc
 
-Northwind Health, its employees, clinics, systems, and all incidents referenced in this report are fictional and were created for training purposes as part of a 
-
-Northwind Health – HIPAA Breach Assessment
-
-## Challenge Overview
-
-Northwind Health is a healthcare SaaS provider supporting approximately 400 clinics and acting as a HIPAA Business Associate.
+Northwind Health – HIPAA 
 
 The objective of this exercise was to assess four privacy incidents using the HIPAA Breach Notification Rule, determine whether they were reportable breaches, identify notification requirements, analyse root causes, and provide recommendations for management and affected clinics.
 
@@ -226,9 +219,4 @@ While Incidents A and B are not reportable HIPAA breaches, I would still notify 
 
 **Decision: Not Reportable**
 
-The laptop contained PHI, however full-disk encryption was enabled, the device was locked, and a remote wipe was issued. Under HIPAA, encrypted PHI is considered secured information. Based on the available facts, there is no evidence that encryption keys were compromised, so the incident would not meet the threshold for a reportable breach.
-
-## Root Cause
-
-The key issue was not the theft itself. PHI had been exported to a local CSV file and stored on an endpoint device, increasing the impact of
-# northwind-hipaa-breach-assessment-
+The laptop contained PHI, however full-disk encryption was enabled, the device was locked, and a remote wipe was issued. Under HIPAA, encrypted PHI is considered secured information. Based on the available facts, there is no evidence that encryption keys were compromised, so the incident wou
