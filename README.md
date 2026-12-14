@@ -190,33 +190,3 @@ The key decision required is whether to issue precautionary notifications for In
 4. Privacy-by-design controls should be integrated into all software development and change management processes.
 5. Organisations should implement monitoring capable of detecting inappropriate access to sensitive records.
 6. Technical controls should support employees handling PHI rather than relying solely on user judgement.
-
-
-Northwind Health, its employees, clinics, systems, and all incidents referenc
-
-Northwind Health – HIPAA 
-
-The objective of this exercise was to assess four privacy incidents using the HIPAA Breach Notification Rule, determine whether they were reportable breaches, identify notification requirements, analyse root causes, and provide recommendations for management and affected clinics.
-
----
-
-# Executive Summary
-
-| Incident | Decision |
-|-----------|-----------|
-| A – Stolen Laptop | Not Reportable |
-| B – Wrong Clinic | Not Reportable |
-| C – Ex-Partner Access | Reportable Breach |
-| D – Public Report Links | More Facts Required (Treat as Likely Reportable) |
-
-While Incidents A and B are not reportable HIPAA breaches, I would still notify the affected clinics under Northwind's contractual requirement to notify suspected breaches within five business days.
-
----
-
-# Incident A – Stolen Laptop
-
-## Assessment
-
-**Decision: Not Reportable**
-
-The laptop contained PHI, however full-disk encryption was enabled, the device was locked, and a remote wipe was issued. Under HIPAA, encrypted PHI is considered secured information. Based on the available facts, there is no evidence that encryption keys were compromised, so the incident wou
